@@ -1,0 +1,6 @@
+{
+  "name": "CG Rural FSSM",
+  "description": "Government of Chhattisgarh Swachh Bharat Mission Rural FSSM operating command portal, featuring live GIS spatial planners, real-time vehicle dispatch networks, FSTP telemetry registries, citizen bookings and rugged driver workflow simulators.",
+  "requestFramePermissions": ["camera", "geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
